@@ -1,0 +1,21 @@
+<odoo>
+    <record id="res_partner_form_inherit_tasks" model="ir.ui.view">
+        <field name="name">res.partner.form.inherit.tasks</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//notebook" position="inside">
+                <page string="Tasks">
+                    <field name="task_ids">
+                        <tree>
+                            <field name="name"/>
+                            <field name="state"/>
+                        </tree>
+                    </field>
+                </page>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

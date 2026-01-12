@@ -1,0 +1,11 @@
+<odoo>
+    <menuitem
+        id="To_Do_root_menu"
+        name="ToDo"
+    />
+    <menuitem
+        id="all_tasks_menu"
+        name="all_tasks"
+        parent="To_Do_root_menu"
+    />
+</odoo>
